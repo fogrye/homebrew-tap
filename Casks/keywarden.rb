@@ -1,6 +1,6 @@
 cask "keywarden" do
-  version "0.2.0,23"
-  sha256 "74d8ae789be976ecb9afff0bfafd99ad87b1422c85b71840d8114eefe330b8af"
+  version "0.2.1,25"
+  sha256 "4758268b20dd609e6badb1a9f14519a381c5a3cf8c889c6e9fc36a76b7421ac4"
 
   url "https://github.com/fogrye/Keywarden/releases/download/v#{version.csv.first}/Keywarden-#{version.csv.first}-#{version.csv.second}.zip"
   name "Keywarden"
